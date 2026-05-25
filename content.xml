@@ -1,0 +1,1987 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260525204004AXVTPC</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605252040040I1WIU</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Cuidamos los fondos marinos.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Leticia Escribano García</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Creación de un libro digital sobre los animales que viven en los fondos marinos.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779733130000</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mplj5jb3-jxnbcvz1q</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mplj5jb3-jxnbcvz1q</odePageId>
+      <odeBlockId>block-1779296873039-yq8368cpp</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jb3-jxnbcvz1q</odePageId>
+          <odeBlockId>block-1779296873039-yq8368cpp</odeBlockId>
+          <odeIdeviceId>idevice-1779296873036-hpnic1ccy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Inicio.png" width="1366" height="342" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779296873036-hpnic1ccy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Inicio.png\" width=\"1366\" height=\"342\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jb3-jxnbcvz1q</odePageId>
+      <odeBlockId>block-1779296909516-eazp8juit</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jb3-jxnbcvz1q</odePageId>
+          <odeBlockId>block-1779296909516-eazp8juit</odeBlockId>
+          <odeIdeviceId>idevice-1779296909513-rh69e4kz4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;">Os preguntaréis ¿qué hacéis aquí?</p>
+<p style="text-align: center;">Pues queridos <em><strong>Little Monsters</strong></em>, os presento nuestro nuevo trabajo. Esta web en la que estáis inmersos es un REA.</p>
+<p style="text-align: center;">Un REA o Recurso Educativo Abierto es uno o varios documentos, materiales y contenidos educativos ofrecidos libre y abiertamente para que cualquiera los pueda utilizar para enseñar, aprender, investigar y/o evaluar.</p>
+<p style="text-align: center;">Este REA que tenemos aquí trata sobre "Cuidar los fondos marinos", y cuyo proyecto final, será realizar un libro digital con la plataforma Book Creator (para los más atrevidos), también podremos realizar un Canva o Genial.ly sobre el animal que me haya tocado.</p>
+<p style="text-align: center;">¿Y por qué trabajamos desde una web?</p>
+<p style="text-align: center;">La idea de este trabajo es hacer un "Flipped Classroom" o Aula invertida. Se trata de que tú en casa, leas e investigues con toda la información que te dejo a continuación. Para que luego en clase nos pongamos manos a la obra. Así si tienes alguna duda, estaré bien cerquita para ayudarte.</p>
+<p style="text-align: center;">ESPERO QUE OS GUSTE.</p>
+<p style="text-align: center;">¡¡A DISFRUTAR!! </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779296909513-rh69e4kz4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\">Os preguntaréis ¿qué hacéis aquí?</p>\n<p style=\"text-align: center;\">Pues queridos <em><strong>Little Monsters</strong></em>, os presento nuestro nuevo trabajo. Esta web en la que estáis inmersos es un REA.</p>\n<p style=\"text-align: center;\">Un REA o Recurso Educativo Abierto es uno o varios documentos, materiales y contenidos educativos ofrecidos libre y abiertamente para que cualquiera los pueda utilizar para enseñar, aprender, investigar y/o evaluar.</p>\n<p style=\"text-align: center;\">Este REA que tenemos aquí trata sobre \"Cuidar los fondos marinos\", y cuyo proyecto final, será realizar un libro digital con la plataforma Book Creator (para los más atrevidos), también podremos realizar un Canva o Genial.ly sobre el animal que me haya tocado.</p>\n<p style=\"text-align: center;\">¿Y por qué trabajamos desde una web?</p>\n<p style=\"text-align: center;\">La idea de este trabajo es hacer un \"Flipped Classroom\" o Aula invertida. Se trata de que tú en casa, leas e investigues con toda la información que te dejo a continuación. Para que luego en clase nos pongamos manos a la obra. Así si tienes alguna duda, estaré bien cerquita para ayudarte.</p>\n<p style=\"text-align: center;\">ESPERO QUE OS GUSTE.</p>\n<p style=\"text-align: center;\">¡¡A DISFRUTAR!! </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mplj5jc1-umtg34604</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mplj5jc1-umtg34604</odePageId>
+      <odeBlockId>block-1779132481585-stow29lhs</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jc1-umtg34604</odePageId>
+          <odeBlockId>block-1779132481585-stow29lhs</odeBlockId>
+          <odeIdeviceId>idevice-1779132481577-ypwxr3q4i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Presentacion.png" width="698" height="175" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779132481577-ypwxr3q4i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Presentacion.png\" width=\"698\" height=\"175\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jc1-umtg34604</odePageId>
+      <odeBlockId>block-1779131290007-hcujwn6ne</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jc1-umtg34604</odePageId>
+          <odeBlockId>block-1779131290007-hcujwn6ne</odeBlockId>
+          <odeIdeviceId>idevice-1779131290001-j6zf3t3q0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><em><strong>Dear Little Monsters,</strong></em></p>
+<p style="text-align: center;">En esta pestaña encontraréis una presentación sobre lo que vamos a trabajar sobre los fondos marinos.</p>
+<p style="text-align: center;">Para ello aquí os dejo un Canva, que recoge todo lo que necesitáis saber.</p>
+<p style="text-align: center;">¿ESTÁIS PREPARADOS PARA COMENZAR ESTA AVENTURA?</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779131290001-j6zf3t3q0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><em><strong>Dear Little Monsters,</strong></em></p>\n<p style=\"text-align: center;\">En esta pestaña encontraréis una presentación sobre lo que vamos a trabajar sobre los fondos marinos.</p>\n<p style=\"text-align: center;\">Para ello aquí os dejo un Canva, que recoge todo lo que necesitáis saber.</p>\n<p style=\"text-align: center;\">¿ESTÁIS PREPARADOS PARA COMENZAR ESTA AVENTURA?</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jc1-umtg34604</odePageId>
+      <odeBlockId>block-1779211760250-l7nkm2732</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jc1-umtg34604</odePageId>
+          <odeBlockId>block-1779211760250-l7nkm2732</odeBlockId>
+          <odeIdeviceId>idevice-1779211760242-wpw82jkcw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHHsgfztsU/DgkeaP2i2djf0yUkGB2XNQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHHsgfztsU/DgkeaP2i2djf0yUkGB2XNQ/view?utm_content=DAHHsgfztsU&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">2.1. Cuidamos los fondos marinos. Leticia Escribano García</a> de Leticia Escribano</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779211760242-wpw82jkcw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHHsgfztsU/DgkeaP2i2djf0yUkGB2XNQ/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHHsgfztsU/DgkeaP2i2djf0yUkGB2XNQ/view?utm_content=DAHHsgfztsU&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">2.1. Cuidamos los fondos marinos. Leticia Escribano García</a> de Leticia Escribano</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mplj5jct-vmx4fnuza</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Licencias y seguridad</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencias y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencias y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mplj5jct-vmx4fnuza</odePageId>
+      <odeBlockId>block-1779132685572-qhd8w9y5m</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jct-vmx4fnuza</odePageId>
+          <odeBlockId>block-1779132685572-qhd8w9y5m</odeBlockId>
+          <odeIdeviceId>idevice-1779132685566-0gl0amoeb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Licencias y seguridad.png" width="1366" height="342" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779132685566-0gl0amoeb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Licencias y seguridad.png\" width=\"1366\" height=\"342\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jct-vmx4fnuza</odePageId>
+      <odeBlockId>block-1779132727201-h5buklzmx</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jct-vmx4fnuza</odePageId>
+          <odeBlockId>block-1779132727201-h5buklzmx</odeBlockId>
+          <odeIdeviceId>idevice-1779132727199-qv7zjd5tm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><em><strong>Little Monsters,</strong></em></p>
+<p style="text-align: center;">Antes de empezar a trabajar en nuestro proyecto sobre los fondos marinos, tenemos que conocer los derechos y deberes que hay que tener en cuenta antes de entrar en internet.</p>
+<p style="text-align: center;">¿QUÉ NECESITO SABER SOBRE LAS LICENCIAS Y SEGURIDAD ANTES DE EMPEZAR A TRABAJAR?</p>
+<p style="text-align: center;">"Recuerda, siempre que tengas duda sobre algo. Antes de nada...</p>
+<p style="text-align: center;"><strong>STOP</strong>.</p>
+<p style="text-align: center;">Busca a algún adulto y pide ayuda.</p>
+<p style="text-align: center;">Verás que todo se vuelve sencillo."</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779132727199-qv7zjd5tm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><em><strong>Little Monsters,</strong></em></p>\n<p style=\"text-align: center;\">Antes de empezar a trabajar en nuestro proyecto sobre los fondos marinos, tenemos que conocer los derechos y deberes que hay que tener en cuenta antes de entrar en internet.</p>\n<p style=\"text-align: center;\">¿QUÉ NECESITO SABER SOBRE LAS LICENCIAS Y SEGURIDAD ANTES DE EMPEZAR A TRABAJAR?</p>\n<p style=\"text-align: center;\">\"Recuerda, siempre que tengas duda sobre algo. Antes de nada...</p>\n<p style=\"text-align: center;\"><strong>STOP</strong>.</p>\n<p style=\"text-align: center;\">Busca a algún adulto y pide ayuda.</p>\n<p style=\"text-align: center;\">Verás que todo se vuelve sencillo.\"</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jct-vmx4fnuza</odePageId>
+      <odeBlockId>block-1779211912323-v2rjz5i7p</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jct-vmx4fnuza</odePageId>
+          <odeBlockId>block-1779211912323-v2rjz5i7p</odeBlockId>
+          <odeIdeviceId>idevice-1779211912320-2sld0igz4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="position: relative; width: 100%; height: 0; padding-top: 250.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHIQQc_xUU/nP16HV7JJ9sRipKniuAtZA/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHIQQc_xUU/nP16HV7JJ9sRipKniuAtZA/view?utm_content=DAHIQQc_xUU&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">2.3. Seguridad y licencias LETICIA ESCRIBANO</a> de Leticia Escribano</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779211912320-2sld0igz4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"position: relative; width: 100%; height: 0; padding-top: 250.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHIQQc_xUU/nP16HV7JJ9sRipKniuAtZA/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHIQQc_xUU/nP16HV7JJ9sRipKniuAtZA/view?utm_content=DAHIQQc_xUU&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">2.3. Seguridad y licencias LETICIA ESCRIBANO</a> de Leticia Escribano</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mplj5jdj-rk1jra1ec</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mplj5jdj-rk1jra1ec</odePageId>
+      <odeBlockId>block-1779212174908-tvn7znzl2</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jdj-rk1jra1ec</odePageId>
+          <odeBlockId>block-1779212174908-tvn7znzl2</odeBlockId>
+          <odeIdeviceId>idevice-1779212174905-xfqszhof7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Curacion de contenido.png" width="726" height="182" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779212174905-xfqszhof7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Curacion de contenido.png\" width=\"726\" height=\"182\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jdj-rk1jra1ec</odePageId>
+      <odeBlockId>block-1779212210645-eb5oiin8u</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jdj-rk1jra1ec</odePageId>
+          <odeBlockId>block-1779212210645-eb5oiin8u</odeBlockId>
+          <odeIdeviceId>idevice-1779212210643-6tooie5ir</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><em><strong>Little Monsters,</strong></em></p>
+<p style="text-align: center;">Hoy en día vivimos rodeados de información a todas horas, pero no hay que confundir cantidad y calidad. Si no clasificas adecuadamente los contenidos desde el principio, acabarás con un montón de información caótica que te costará aprovechar. </p>
+<p style="text-align: center;">Para que esto no ocurra, he creado un Padlet con la información que necesitas para realizar nuestro cuento final sobre los fondos marinos.</p>
+<p style="text-align: center;">A continuación lo podrás ver. Pero... ¿Qué es un Padlet, maestra?</p>
+<p style="text-align: center;">Padlet es un muro donde alumnas, alumnos, maestros y maestras escriben, suben sus trabajos, tareas y archivos en general. Además es una herramienta muy potente para trabajar de manera colaborativa. </p>
+<p style="text-align: center;">ASÍ QUE YA SABES, SI ENCUENTRAS INFORMACIÓN QUE NOS PUEDA SERVIR DE AYUDA, NO DUDES MONSTRUITO, Y COMPÁRTELO CON TODOS NOSOTROS EN PADLET.</p>
+<p style="text-align: center;">Solo tienes que pinchar en el "+".</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779212210643-6tooie5ir","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><em><strong>Little Monsters,</strong></em></p>\n<p style=\"text-align: center;\">Hoy en día vivimos rodeados de información a todas horas, pero no hay que confundir cantidad y calidad. Si no clasificas adecuadamente los contenidos desde el principio, acabarás con un montón de información caótica que te costará aprovechar. </p>\n<p style=\"text-align: center;\">Para que esto no ocurra, he creado un Padlet con la información que necesitas para realizar nuestro cuento final sobre los fondos marinos.</p>\n<p style=\"text-align: center;\">A continuación lo podrás ver. Pero... ¿Qué es un Padlet, maestra?</p>\n<p style=\"text-align: center;\">Padlet es un muro donde alumnas, alumnos, maestros y maestras escriben, suben sus trabajos, tareas y archivos en general. Además es una herramienta muy potente para trabajar de manera colaborativa. </p>\n<p style=\"text-align: center;\">ASÍ QUE YA SABES, SI ENCUENTRAS INFORMACIÓN QUE NOS PUEDA SERVIR DE AYUDA, NO DUDES MONSTRUITO, Y COMPÁRTELO CON TODOS NOSOTROS EN PADLET.</p>\n<p style=\"text-align: center;\">Solo tienes que pinchar en el \"+\".</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mplj5je3-q89m3defe</odePageId>
+  <odeParentPageId>page-mplj5jdj-rk1jra1ec</odeParentPageId>
+  <pageName>Padlet</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Padlet</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Padlet</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mplj5je3-q89m3defe</odePageId>
+      <odeBlockId>block-1779212596217-ofj1rkpra</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5je3-q89m3defe</odePageId>
+          <odeBlockId>block-1779212596217-ofj1rkpra</odeBlockId>
+          <odeIdeviceId>idevice-1779212596212-pf0xdic2x</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/alisello0303/herramientas-para-el-producto-final-dwx9okl8mcfi33i4?lang=es" size="4" width="600" height="800" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mplj5jfy-w6frxlx09</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mplj5jfy-w6frxlx09</odePageId>
+      <odeBlockId>block-1779212725523-s372svp2j</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jfy-w6frxlx09</odePageId>
+          <odeBlockId>block-1779212725523-s372svp2j</odeBlockId>
+          <odeIdeviceId>idevice-1779212725518-5bwrnrafy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Linea temporal.png" width="1366" height="342" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779212725518-5bwrnrafy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Linea temporal.png\" width=\"1366\" height=\"342\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jfy-w6frxlx09</odePageId>
+      <odeBlockId>block-1779212757568-fluit4fd0</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jfy-w6frxlx09</odePageId>
+          <odeBlockId>block-1779212757568-fluit4fd0</odeBlockId>
+          <odeIdeviceId>idevice-1779212757566-a9iy2p2i6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><em><strong>Little Monsters,</strong></em></p>
+<p style="text-align: center;">Después de taaaaaaanta explicación, ahora os traigo un Genial.ly que nos va a ayudar a ver de un vistazo tres cosas:</p>
+<ul>
+<li style="text-align: left;">¿Qué vamos a hacer?</li>
+<li style="text-align: left;">¿Cómo?</li>
+<li style="text-align: left;">¿Cuándo?</li>
+</ul>
+<p style="text-align: center;">Un Genial.ly es como una diapositiva, pero.... ¡ES INTERACTIVA!</p>
+<p style="text-align: center;">Para saber toda la información, debes pinchar en los iconos que pone "+" y averiguarás qué nos depara nuestra aventura.</p>
+<p style="text-align: center;">Y qué mejor que tener un mapa pirata, para después investigar sobre los fondos marinos, ¿No? </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779212757566-a9iy2p2i6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><em><strong>Little Monsters,</strong></em></p>\n<p style=\"text-align: center;\">Después de taaaaaaanta explicación, ahora os traigo un Genial.ly que nos va a ayudar a ver de un vistazo tres cosas:</p>\n<ul>\n<li style=\"text-align: left;\">¿Qué vamos a hacer?</li>\n<li style=\"text-align: left;\">¿Cómo?</li>\n<li style=\"text-align: left;\">¿Cuándo?</li>\n</ul>\n<p style=\"text-align: center;\">Un Genial.ly es como una diapositiva, pero.... ¡ES INTERACTIVA!</p>\n<p style=\"text-align: center;\">Para saber toda la información, debes pinchar en los iconos que pone \"+\" y averiguarás qué nos depara nuestra aventura.</p>\n<p style=\"text-align: center;\">Y qué mejor que tener un mapa pirata, para después investigar sobre los fondos marinos, ¿No? </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jfy-w6frxlx09</odePageId>
+      <odeBlockId>block-1779212937389-2f5g1j7wi</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jfy-w6frxlx09</odePageId>
+          <odeBlockId>block-1779212937389-2f5g1j7wi</odeBlockId>
+          <odeIdeviceId>idevice-1779212937385-i5ocdy0fm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="width: 100%;">
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe width="1200" height="675" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" title="Timeline Pirata" frameborder="0" src="https://view.genially.com/6a03741630d79e820597f76d" type="text/html" allowscriptaccess="always" allowfullscreen="allowfullscreen" scrolling="yes" allownetworking="all"></iframe></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779212937385-i5ocdy0fm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"width: 100%;\">\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\"><iframe width=\"1200\" height=\"675\" style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%;\" title=\"Timeline Pirata\" frameborder=\"0\" src=\"https://view.genially.com/6a03741630d79e820597f76d\" type=\"text/html\" allowscriptaccess=\"always\" allowfullscreen=\"allowfullscreen\" scrolling=\"yes\" allownetworking=\"all\"></iframe></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mplj5jgb-gzycgwpiz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tareas</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mplj5jgb-gzycgwpiz</odePageId>
+      <odeBlockId>block-1779213162637-6zo6aej34</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jgb-gzycgwpiz</odePageId>
+          <odeBlockId>block-1779213162637-6zo6aej34</odeBlockId>
+          <odeIdeviceId>idevice-1779213162629-u2btyws04</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Tareas.png" width="1366" height="342" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779213162629-u2btyws04","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Tareas.png\" width=\"1366\" height=\"342\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jgb-gzycgwpiz</odePageId>
+      <odeBlockId>block-1779213191494-oeog5ilam</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jgb-gzycgwpiz</odePageId>
+          <odeBlockId>block-1779213191494-oeog5ilam</odeBlockId>
+          <odeIdeviceId>idevice-1779213191492-nk28qnw72</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><em><strong>Little Monsters,</strong></em></p>
+<p style="text-align: center;">Ahora sí que sí ya nos vamos a poner manos a la obra después de tanta teoría y tanto leer...</p>
+<p style="text-align: center;">En la línea temporal habéis podido ver, qué vamos a hacer. Pero solo de un vistazo. Ahora en la pestaña "sesiones" vais a poder ver qué vamos a hacer, en la hora de qué asignatura y los pasos que tenemos que seguir. </p>
+<p style="text-align: center;">AHORA SÍ QUE SÍ. ¡¡ARRANCAMOS MOTORES!!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779213191492-nk28qnw72","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><em><strong>Little Monsters,</strong></em></p>\n<p style=\"text-align: center;\">Ahora sí que sí ya nos vamos a poner manos a la obra después de tanta teoría y tanto leer...</p>\n<p style=\"text-align: center;\">En la línea temporal habéis podido ver, qué vamos a hacer. Pero solo de un vistazo. Ahora en la pestaña \"sesiones\" vais a poder ver qué vamos a hacer, en la hora de qué asignatura y los pasos que tenemos que seguir. </p>\n<p style=\"text-align: center;\">AHORA SÍ QUE SÍ. ¡¡ARRANCAMOS MOTORES!!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mplj5jgm-2eoelpu0e</odePageId>
+  <odeParentPageId>page-mplj5jgb-gzycgwpiz</odeParentPageId>
+  <pageName>Sesiones</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesiones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesiones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mplj5jgm-2eoelpu0e</odePageId>
+      <odeBlockId>block-1779213252024-paprdgxd8</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jgm-2eoelpu0e</odePageId>
+          <odeBlockId>block-1779213252024-paprdgxd8</odeBlockId>
+          <odeIdeviceId>idevice-1779213252022-lwrcqd8kp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1><strong>Sesión 1 y 2.</strong></h1>
+<p style="text-align: center;"><br /><strong>Herramienta digital: </strong>Canva<br /><strong>Agrupamientos: </strong>Tu equipo de clase (3 compañeros/as)<br /><strong>Duración: </strong>2 sesiones de Conocimiento del Medio.</p>
+<p><strong>Pasos a seguir:</strong></p>
+<ol>
+<li>Elige tu equipo.</li>
+<li>Decid entre todos qué animal queréis trabajar.</li>
+<li>Investiga información sobre ese animal:</li>
+</ol>
+<ul style="list-style-type: circle;">
+<li>Dónde vive.</li>
+<li>Qué come.</li>
+<li>Cómo se reproduce.</li>
+<li>Cuántos años vive.</li>
+<li>Datos curiosos.</li>
+<li>Otros.</li>
+</ul>
+<p>   4. Realiza un Canva con toda la información.</p>
+<h1><br /><strong>Sesión 3 y 4.</strong></h1>
+<p style="text-align: center;"><br /><strong>Herramienta digital:</strong> Canva<br /><strong>Agrupamientos:</strong> Tu equipo de clase (3 compañeros/as)<br /><strong>Duración: </strong>1 sesión de Matemáticas y 1 sesión de Educación Artística (Plástica).</p>
+<p><strong>Pasos a seguir:</strong></p>
+<ol>
+<li>Piensa qué tipo de juego quieres crear.</li>
+<li>Inventa las reglas.</li>
+<li>Realiza un boceto del tablero con papel y lápiz.</li>
+<li>Es hora de crear tu tablero con Canva.</li>
+</ol>
+<h1><br /><strong>Sesión 5 y 6.</strong></h1>
+<p style="text-align: center;"><br /><strong>Herramientas digitales:</strong> Book creator y Word.<br /><strong>Agrupamientos: </strong>Tu equipo de clase (3 compañeros/as).<br /><strong>Temporalización:</strong> 1 sesión de Lengua y 1 sesión de Matemáticas.</p>
+<p><strong>Pasos a seguir:</strong></p>
+<p>Libro que vamos a digitalizar: Ana Alonso : "<em>Los biblionautas</em>".</p>
+<ol>
+<li>Redacta en Word el capítulo del libro que te haya tocado.</li>
+<li>Digitaliza el libro con Book Creator (es decir, pasa el texto de una app a otra).</li>
+<li>Decora el libro de acuerdo a la temática del capítulo.</li>
+</ol>
+<ul style="list-style-type: circle;">
+<li>Dale color a los títulos.</li>
+<li>Inserta imágnes.</li>
+<li>Otros.</li>
+</ul>
+<h1><br />Sesión 7.</h1>
+<p style="text-align: center;"><br /><strong>Herramienta digital: </strong>Book Creator.<br /><strong>Agrupamientos: </strong>Grupo mediano (dos grupo pequeños para cada clase de infantil)<br /><strong>Duración:</strong> 1 sesión de Lengua.</p>
+<p><strong>Pasos a seguir:</strong></p>
+<ol>
+<li>Proyecta nuestro libro digitalizado.</li>
+<li>Nos iremos a las clases de educación infantil y se lo contaremos y representaremos a los niños/as.</li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779213252022-lwrcqd8kp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1><strong>Sesión 1 y 2.</strong></h1>\n<p style=\"text-align: center;\"><br /><strong>Herramienta digital: </strong>Canva<br /><strong>Agrupamientos: </strong>Tu equipo de clase (3 compañeros/as)<br /><strong>Duración: </strong>2 sesiones de Conocimiento del Medio.</p>\n<p><strong>Pasos a seguir:</strong></p>\n<ol>\n<li>Elige tu equipo.</li>\n<li>Decid entre todos qué animal queréis trabajar.</li>\n<li>Investiga información sobre ese animal:</li>\n</ol>\n<ul style=\"list-style-type: circle;\">\n<li>Dónde vive.</li>\n<li>Qué come.</li>\n<li>Cómo se reproduce.</li>\n<li>Cuántos años vive.</li>\n<li>Datos curiosos.</li>\n<li>Otros.</li>\n</ul>\n<p>   4. Realiza un Canva con toda la información.</p>\n<h1><br /><strong>Sesión 3 y 4.</strong></h1>\n<p style=\"text-align: center;\"><br /><strong>Herramienta digital:</strong> Canva<br /><strong>Agrupamientos:</strong> Tu equipo de clase (3 compañeros/as)<br /><strong>Duración: </strong>1 sesión de Matemáticas y 1 sesión de Educación Artística (Plástica).</p>\n<p><strong>Pasos a seguir:</strong></p>\n<ol>\n<li>Piensa qué tipo de juego quieres crear.</li>\n<li>Inventa las reglas.</li>\n<li>Realiza un boceto del tablero con papel y lápiz.</li>\n<li>Es hora de crear tu tablero con Canva.</li>\n</ol>\n<h1><br /><strong>Sesión 5 y 6.</strong></h1>\n<p style=\"text-align: center;\"><br /><strong>Herramientas digitales:</strong> Book creator y Word.<br /><strong>Agrupamientos: </strong>Tu equipo de clase (3 compañeros/as).<br /><strong>Temporalización:</strong> 1 sesión de Lengua y 1 sesión de Matemáticas.</p>\n<p><strong>Pasos a seguir:</strong></p>\n<p>Libro que vamos a digitalizar: Ana Alonso : \"<em>Los biblionautas</em>\".</p>\n<ol>\n<li>Redacta en Word el capítulo del libro que te haya tocado.</li>\n<li>Digitaliza el libro con Book Creator (es decir, pasa el texto de una app a otra).</li>\n<li>Decora el libro de acuerdo a la temática del capítulo.</li>\n</ol>\n<ul style=\"list-style-type: circle;\">\n<li>Dale color a los títulos.</li>\n<li>Inserta imágnes.</li>\n<li>Otros.</li>\n</ul>\n<h1><br />Sesión 7.</h1>\n<p style=\"text-align: center;\"><br /><strong>Herramienta digital: </strong>Book Creator.<br /><strong>Agrupamientos: </strong>Grupo mediano (dos grupo pequeños para cada clase de infantil)<br /><strong>Duración:</strong> 1 sesión de Lengua.</p>\n<p><strong>Pasos a seguir:</strong></p>\n<ol>\n<li>Proyecta nuestro libro digitalizado.</li>\n<li>Nos iremos a las clases de educación infantil y se lo contaremos y representaremos a los niños/as.</li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mplj5jgt-959sy8j1r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mplj5jgt-959sy8j1r</odePageId>
+      <odeBlockId>block-1779215307497-o7pj4efzj</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jgt-959sy8j1r</odePageId>
+          <odeBlockId>block-1779215307497-o7pj4efzj</odeBlockId>
+          <odeIdeviceId>idevice-1779215307494-54jcar48l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Instrumentos de ev .png" width="1366" height="342" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779215307494-54jcar48l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Instrumentos de ev .png\" width=\"1366\" height=\"342\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jgt-959sy8j1r</odePageId>
+      <odeBlockId>block-1779215237568-mlzk06fnl</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jgt-959sy8j1r</odePageId>
+          <odeBlockId>block-1779215237568-mlzk06fnl</odeBlockId>
+          <odeIdeviceId>idevice-1779215237563-khaoht1ev</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><em><strong>Little Monsters,</strong></em></p>
+<p style="text-align: center;">Ya solo nos queda saber una cosa, pero no por ser la última es la menos importante. Ya que ahora te voy a dejar un Canva en el que podrás ver, las rúbricas que voy a utilizar para evaluar vuestro trabajo.</p>
+<p style="text-align: center;">Estas rúbricas os van a ayudar a saber qué cosas no os pueden faltar en vuestro producto final.</p>
+<p style="text-align: center;">Por otro lado, podréis ver una diana. Esta, la utilizaréis en clase para autoevaluar vuestro propio trabajo. Os la dejo para que le vayáis echando un vistazo.</p>
+<p style="text-align: center;">NOS VEMOS EN CLASE.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779215237563-khaoht1ev","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><em><strong>Little Monsters,</strong></em></p>\n<p style=\"text-align: center;\">Ya solo nos queda saber una cosa, pero no por ser la última es la menos importante. Ya que ahora te voy a dejar un Canva en el que podrás ver, las rúbricas que voy a utilizar para evaluar vuestro trabajo.</p>\n<p style=\"text-align: center;\">Estas rúbricas os van a ayudar a saber qué cosas no os pueden faltar en vuestro producto final.</p>\n<p style=\"text-align: center;\">Por otro lado, podréis ver una diana. Esta, la utilizaréis en clase para autoevaluar vuestro propio trabajo. Os la dejo para que le vayáis echando un vistazo.</p>\n<p style=\"text-align: center;\">NOS VEMOS EN CLASE.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jgt-959sy8j1r</odePageId>
+      <odeBlockId>block-1779302321244-mt94sm8g1</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jgt-959sy8j1r</odePageId>
+          <odeBlockId>block-1779302321244-mt94sm8g1</odeBlockId>
+          <odeIdeviceId>idevice-1779302321235-uictylu32</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHKIpFVK1M/Y1Nlk2VNC26wbEmEV1P7uQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHKIpFVK1M/Y1Nlk2VNC26wbEmEV1P7uQ/view?utm_content=DAHKIpFVK1M&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">8.1. Instrumentos de evaluación Leticia Escribano</a> de Leticia Escribano</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779302321235-uictylu32","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHKIpFVK1M/Y1Nlk2VNC26wbEmEV1P7uQ/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHKIpFVK1M/Y1Nlk2VNC26wbEmEV1P7uQ/view?utm_content=DAHKIpFVK1M&utm_campaign=designshare&utm_medium=embeds&utm_source=link\" target=\"_blank\" rel=\"noopener\">8.1. Instrumentos de evaluación Leticia Escribano</a> de Leticia Escribano</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mplj5jh8-ovnm3u19v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mplj5jh8-ovnm3u19v</odePageId>
+      <odeBlockId>block-1779214197405-w0ipts8mz</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jh8-ovnm3u19v</odePageId>
+          <odeBlockId>block-1779214197405-w0ipts8mz</odeBlockId>
+          <odeIdeviceId>idevice-1779214197395-362vi8jze</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Guia didactica.png" width="1366" height="342" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779214197395-362vi8jze","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Guia didactica.png\" width=\"1366\" height=\"342\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jh8-ovnm3u19v</odePageId>
+      <odeBlockId>block-1779214963101-5sqvas0am</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jh8-ovnm3u19v</odePageId>
+          <odeBlockId>block-1779214963101-5sqvas0am</odeBlockId>
+          <odeIdeviceId>idevice-1779214963093-abtzrby07</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Curso al que va dirigido:</strong></p>
+<p>4º de Educación Primaria.</p>
+<p><br /><strong>Objetivo:</strong></p>
+<p>Se pretende que el alumnado conozca la importancia del cuidado del medio ambiente y en especial de la flora marina y las consecuencias que puede tener el deterioro del mismo a causa de los seres humanos.</p>
+<p><br /><strong>Temporalización:</strong> 3 semanas.</p>
+<ul>
+<li>2 sesiones semanales de Conocimiento del Medio.</li>
+<li>2 sesiones de Lengua.</li>
+<li>1 sesión de Artística.</li>
+<li>2 sesiones de Matemáticas.</li>
+</ul>
+<p><br /><strong>Actividades:</strong></p>
+<ul>
+<li>Investigación.</li>
+<li>Creación de juegos de mesa sobre fondos marinos.</li>
+<li>Creación de un libro digital sobre animales que viven en el fondo del mar.</li>
+<li>Cuentacuentos a nuestro alumnado de infantil.</li>
+</ul>
+<p><br /><strong>Evaluación:</strong></p>
+<ul>
+<li>La evaluación de esta SdA será continua, global y con un carácter formativo.</li>
+<li>Para ello se hace necesaria la exposición de los criterios de evaluación, ya que se prioriza una evaluación transparente.</li>
+<li>A continuación en el siguiente enlace se podrá visualizar, la tarea a trabajar junto con su criterio asociado, tipo de agrupamiento, cuanto tiempo se necesita para realizar dicha actividad y una posible herramienta para realizar la tarea que se pide.</li>
+<li title=""><a href="guia-didactica.html" rel="author noopener" target="_blank">Asociamos criterios con actividades</a></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779214963093-abtzrby07","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Curso al que va dirigido:</strong></p>\n<p>4º de Educación Primaria.</p>\n<p><br /><strong>Objetivo:</strong></p>\n<p>Se pretende que el alumnado conozca la importancia del cuidado del medio ambiente y en especial de la flora marina y las consecuencias que puede tener el deterioro del mismo a causa de los seres humanos.</p>\n<p><br /><strong>Temporalización:</strong> 3 semanas.</p>\n<ul>\n<li>2 sesiones semanales de Conocimiento del Medio.</li>\n<li>2 sesiones de Lengua.</li>\n<li>1 sesión de Artística.</li>\n<li>2 sesiones de Matemáticas.</li>\n</ul>\n<p><br /><strong>Actividades:</strong></p>\n<ul>\n<li>Investigación.</li>\n<li>Creación de juegos de mesa sobre fondos marinos.</li>\n<li>Creación de un libro digital sobre animales que viven en el fondo del mar.</li>\n<li>Cuentacuentos a nuestro alumnado de infantil.</li>\n</ul>\n<p><br /><strong>Evaluación:</strong></p>\n<ul>\n<li>La evaluación de esta SdA será continua, global y con un carácter formativo.</li>\n<li>Para ello se hace necesaria la exposición de los criterios de evaluación, ya que se prioriza una evaluación transparente.</li>\n<li>A continuación en el siguiente enlace se podrá visualizar, la tarea a trabajar junto con su criterio asociado, tipo de agrupamiento, cuanto tiempo se necesita para realizar dicha actividad y una posible herramienta para realizar la tarea que se pide.</li>\n<li title=\"\"><a href=\"exe-node:page-mplj5jh8-ovnm3u19v\" rel=\"author noopener\" target=\"_blank\">Asociamos criterios con actividades</a></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mplj5jhh-8fyyot2qk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mplj5jhh-8fyyot2qk</odePageId>
+      <odeBlockId>block-1779297028836-191u4ukwl</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jhh-8fyyot2qk</odePageId>
+          <odeBlockId>block-1779297028836-191u4ukwl</odeBlockId>
+          <odeIdeviceId>idevice-1779297028832-0r2g3iwnv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Creditos.png" width="1366" height="342" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779297028832-0r2g3iwnv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Creditos.png\" width=\"1366\" height=\"342\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mplj5jhh-8fyyot2qk</odePageId>
+      <odeBlockId>block-1779297479822-h4ssepmkt</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mplj5jhh-8fyyot2qk</odePageId>
+          <odeBlockId>block-1779297479822-h4ssepmkt</odeBlockId>
+          <odeIdeviceId>idevice-1779297479818-5fbdr35j7</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Cuidamos los fondos marinos.</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Creación de un libro digital sobre los animales que viven en los fondos marinos.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Leticia Escribano García</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;"></p>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
